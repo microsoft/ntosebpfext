@@ -107,6 +107,7 @@ jobs:
         image:
           - server2022
           - server2025
+          - win11
     with:
       name: neteventebpfext_driver_${{ matrix.image }}
       pre_test: .\setup_ebpf_cicd_tests.ps1 -KmTracing $true -KmTraceType "memory"
@@ -129,6 +130,7 @@ jobs:
         image:
           - server2022
           - server2025
+          - win11
     with:
       name: ntosebpfext_driver_${{ matrix.image }}
       pre_test: .\setup_ebpf_cicd_tests.ps1 -KmTracing $true -KmTraceType "memory"
